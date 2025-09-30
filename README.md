@@ -1,0 +1,2 @@
+# Gemini-ai
+Code assistant 
